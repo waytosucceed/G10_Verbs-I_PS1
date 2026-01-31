@@ -1,0 +1,207 @@
+{
+  "heading": "G10_Verbs-I_MCQs",
+  "topics": [
+    {
+      "heading": "Verbs-I",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Read the following sentence: <i>“The coach praised the team after the match.”</i><br> Which word is the finite verb?"
+    ],
+    "options": [
+      { "text": "coach" },
+      { "text": "praised" },
+      { "text": "team" },
+      { "text": "match" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Read the sentence: <i>“Running every morning improves her stamina.”</i><br> What is the function of the word “Running”?"
+    ],
+    "options": [
+      { "text": "Finite verb" },
+      { "text": "Linking verb" },
+      { "text": "Non-finite verb acting as a noun" },
+      { "text": "Predicate adjective" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Read the sentence: <i>“The children have finished their homework.”</i><br> Which verb is non-finite?"
+    ],
+    "options": [
+      { "text": "have" },
+      { "text": "finished" },
+      { "text": "children" },
+      { "text": "homework" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Read the sentence: <i>“She must complete the assignment today.”</i><br> Why is “must” finite in this sentence?"
+    ],
+    "options": [
+      { "text": "It shows action" },
+      { "text": "It is the first verb in the verb phrase" },
+      { "text": "It ends with –ing" },
+      { "text": "It functions as a noun" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Read the sentence: <i>“The soup tastes delicious.”</i><br> Which word is a predicate adjective?"
+    ],
+    "options": [
+      { "text": "soup" },
+      { "text": "tastes" },
+      { "text": "delicious" },
+      { "text": "the" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Read the sentence: <i>“He was chosen to lead the group.”</i> <br>How many finite verbs are in this sentence?"
+    ],
+    "options": [
+      { "text": "One" },
+      { "text": "Two" },
+      { "text": "Three" },
+      { "text": "Zero" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Read the sentence: <i>“The manager became a leader.”</i><br> What is “a leader” in this sentence?"
+    ],
+    "options": [
+      { "text": "Direct object" },
+      { "text": "Predicate noun" },
+      { "text": "Predicate adjective" },
+      { "text": "Non-finite verb" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Read the sentence: <i>“She hopes to win the competition.”</i> <br>Which word is the finite verb?"
+    ],
+    "options": [
+      { "text": "hopes" },
+      { "text": "to win" },
+      { "text": "win" },
+      { "text": "competition" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Read the sentence: <i>“They were excited about the trip.”</i><br> Which verb type is “were”?"
+    ],
+    "options": [
+      { "text": "Action verb" },
+      { "text": "Modal auxiliary" },
+      { "text": "Linking verb" },
+      { "text": "Non-finite verb" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Read the sentence: <i>“The artist enjoys painting portraits.”</i><br> How many non-finite verbs are present?"
+    ],
+    "options": [
+      { "text": "One" },
+      { "text": "Two" },
+      { "text": "Three" },
+      { "text": "Zero" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the following sentence using the most appropriate word:<br> Despite the cheap decorations and loud colours, the organisers tried to present the event as elegant, but the result appeared __________ rather than impressive."
+    ],
+    "options": [
+      { "text": "Refulgent" },
+      { "text": "Tawdry" },
+      { "text": "Adjudication" },
+      { "text": "The blind leading the blind" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What is the meaning of the word refulgent?"
+    ],
+    "options": [
+      { "text": "Cheap and tasteless in appearance" },
+      { "text": "Brightly shining or radiant" },
+      { "text": "A formal legal judgment or decision" },
+      { "text": "People refusing to accept obvious truth" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Complete the sentence with the most appropriate idiom:<br> When the inexperienced intern began training the new recruits, the manager muttered that it was simply __________."
+    ],
+    "options": [
+      { "text": "Refulgent" },
+      { "text": "Tawdry" },
+      { "text": "The blind leading the blind" },
+      { "text": "Adjudication" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "What does the proverb “There are none so blind as those who will not see” suggest?"
+    ],
+    "options": [
+      { "text": "People with physical blindness cannot learn" },
+      { "text": "Ignorance is caused by lack of education" },
+      { "text": "Some people deliberately refuse to accept the truth" },
+      { "text": "Leadership requires strong vision" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Complete the following sentence using the most appropriate proverb:<br> Despite being shown clear evidence that the plan would fail, the committee refused to reconsider their decision, proving that __________."
+    ],
+    "options": [
+      { "text": "Refulgent" },
+      { "text": "Tawdry" },
+      { "text": "There are none so blind as those who will not see" },
+      { "text": "Adjudication" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
